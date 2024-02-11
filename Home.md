@@ -15,3 +15,11 @@ Welcome to the QuickScanQuestPro wiki!
 
 # Meeting Minutes
 * [21-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-11)
+
+
+
+
+# Project Milestone
+* Part 1
+** 
+
