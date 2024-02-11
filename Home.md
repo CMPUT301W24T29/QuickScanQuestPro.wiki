@@ -21,5 +21,5 @@ Welcome to the QuickScanQuestPro wiki!
 
 # Project Milestone
 * Part 1
- * [Team](https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/README.md)
+  * [Team](https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/README.md)
 
