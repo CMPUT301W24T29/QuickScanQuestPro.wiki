@@ -18,7 +18,7 @@ Welcome to the QuickScanQuestPro wiki!
 * Part 1:
   * [Team](https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/README.md)
 * Part 2:
-  * [Project Backlog](https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/README.md)
+  * [Project Backlog](https://github.com/orgs/CMPUT301W24T29/projects/1/views/1)
   * UI Mockups
   * Storyboard Sequences
   * CRC Cards
