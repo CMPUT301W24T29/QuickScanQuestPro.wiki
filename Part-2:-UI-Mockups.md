@@ -1,4 +1,5 @@
 [Event Dashboard](https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/Screenshot_2024-02-12_at_11.38.35_PM.png)
+
 ![](https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/Screenshot_2024-02-12_at_11.38.35_PM.png)
 
 [Create Event](https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/Screenshot_2024-02-12_at_11.38.54_PM.png)
