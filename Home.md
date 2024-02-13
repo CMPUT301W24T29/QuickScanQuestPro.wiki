@@ -12,7 +12,8 @@ Welcome to the QuickScanQuestPro wiki!
 | Shawn Belhumeur | sdbelhum |
 
 # Meeting Minutes
-* [21-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-11)
+* [11-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-11)
+* [12-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-12)
 
 # Project Milestone
 * Part 1:
