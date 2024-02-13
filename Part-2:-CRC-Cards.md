@@ -38,8 +38,8 @@ Delete User | DatabaseService
 # Organizer
 Responsibilities | Collaborators
 -- | --
-Create Events | DatabaseService
-Send notifications to Event Attendees | NotificationService, Event
+Create Events | DatabaseService, EventCreationPage
+Send notifications to Event Attendees | NotificationService, Event, EventDetailsPage
 Share QR Codes | QRCode, EventDetailsPage
 Receive notification when crossing checkin milestone for an event | NotificationService
 
