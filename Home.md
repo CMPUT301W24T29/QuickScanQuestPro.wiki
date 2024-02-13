@@ -20,5 +20,5 @@ Welcome to the QuickScanQuestPro wiki!
 * Part 2:
   * [Project Backlog](https://github.com/orgs/CMPUT301W24T29/projects/1/views/1)
   * [UI Mockups](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-2:-UI-Mockups)
-  * Storyboard Sequences
-  * CRC Cards
+  * [Storyboard Sequences](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-2:-Storyboard-Sequences)
+  * [CRC Cards](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-2:-CRC-Cards)
