@@ -1,0 +1,2 @@
+[Storyboard Sequences](https://raw.githubusercontent.com/CMPUT301W24T29/QuickScanQuestPro/main/MockupUIpictures/MockupUI/Slice_12x.png)
+![](https://raw.githubusercontent.com/CMPUT301W24T29/QuickScanQuestPro/main/MockupUIpictures/MockupUI/Slice_12x.png)
