@@ -27,4 +27,4 @@ Welcome to the QuickScanQuestPro wiki!
   * [Storyboard Sequences](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-2:-Storyboard-Sequences)
   * [CRC Cards](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-2:-CRC-Cards)
 * Part 3:
-  * 
+  * :)
