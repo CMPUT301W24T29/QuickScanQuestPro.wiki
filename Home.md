@@ -17,6 +17,7 @@ Welcome to the QuickScanQuestPro wiki!
 * [15-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-15)
 * [20-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-20)
 * [28-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-28)
+* [29-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-29)
 
 # Project Milestone
 * Part 1:
@@ -27,4 +28,6 @@ Welcome to the QuickScanQuestPro wiki!
   * [Storyboard Sequences](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-2:-Storyboard-Sequences)
   * [CRC Cards](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-2:-CRC-Cards)
 * Part 3:
-  * :)
+  * Updated UI Mockups
+  * Updated Storyboard Sequences
+  * UML Diagrams
