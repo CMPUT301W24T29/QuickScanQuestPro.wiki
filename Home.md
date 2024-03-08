@@ -34,3 +34,4 @@ Welcome to the QuickScanQuestPro wiki!
   * [Updated UI Mockups](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3:-Updated-UI-Mockups)
   * [Updated Storyboard Sequences](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3:-Updated-Storyboard-Sequences)
   * [UML Diagrams](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3:-UML-Diagrams)
+  * [Test Setup](https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/Tests_README.txt)
