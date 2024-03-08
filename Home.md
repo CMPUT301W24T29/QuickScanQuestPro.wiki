@@ -20,6 +20,7 @@ Welcome to the QuickScanQuestPro wiki!
 * [29-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-29)
 * [04-Mar-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-03-04)
 * [05-Mar-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-03-05)
+* [06-Mar-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-03-06)
 * [07-Mar-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-03-08)
 
 # Project Milestone
