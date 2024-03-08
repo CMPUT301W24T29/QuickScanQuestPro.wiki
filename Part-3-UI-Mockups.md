@@ -21,3 +21,18 @@
 ### Admin Manage Profiles Fragment
 <img width="208" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/assets/93353004/ec6aee0e-7b14-4e6f-bac2-60a4dc83c26b">
 
+### Event Dashboard Fragment
+<img width="173" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/assets/93353004/358f44a2-bfc3-4122-a6bf-8093be2029a8">
+
+### Event Details Fragment
+<img width="175" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/assets/93353004/06f23500-69b1-480f-9cd6-0a20259d4481">
+
+### Event Creation Fragment
+<img width="168" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/assets/93353004/aab97df2-ea9f-4ed5-8d96-bb1042c4c4f3">
+
+### Event Details Fragment
+<img width="168" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/assets/93353004/5a7d6451-a14b-44d3-b7ad-62a0146c7e28">
+
+### Event Details Fragment
+<img width="161" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/assets/93353004/66f24843-6be1-41d8-b735-ffe8cb465ac5">
+
