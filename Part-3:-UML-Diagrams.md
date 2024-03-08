@@ -1,0 +1,2 @@
+[UML Diagrams](https://raw.githubusercontent.com/CMPUT301W24T29/QuickScanQuestPro/main/MockupUIpictures/MockupUI/part3UMLquickscanpro.png)
+![](https://raw.githubusercontent.com/CMPUT301W24T29/QuickScanQuestPro/main/MockupUIpictures/MockupUI/part3UMLquickscanpro.png)
