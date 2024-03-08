@@ -31,6 +31,6 @@ Welcome to the QuickScanQuestPro wiki!
   * [Storyboard Sequences](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-2:-Storyboard-Sequences)
   * [CRC Cards](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-2:-CRC-Cards)
 * Part 3:
-  * [Updated UI Mockups](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3-UI-Mockups)
+  * [Updated UI Mockups](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3:-Updated-UI-Mockups)
   * [Updated Storyboard Sequences](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3:-Updated-Storyboard-Sequences)
-  * UML Diagrams
+  * [UML Diagrams](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3:-UML-Diagrams)
