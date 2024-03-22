@@ -10,6 +10,7 @@ Welcome to the QuickScanQuestPro wiki!
 | Alastair Macdonald | alastai1 |
 | Eric Mah | emah2 |
 | Shawn Belhumeur | sdbelhum |
+| Pooja | pprasad1 |
 
 # Meeting Minutes
 * [11-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-11)
@@ -37,5 +38,8 @@ Welcome to the QuickScanQuestPro wiki!
   * [Updated UI Mockups](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3:-Updated-UI-Mockups)
   * [Updated Storyboard Sequences](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3:-Updated-Storyboard-Sequences)
   * [UML Diagrams](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-3:-UML-Diagrams)
-  * [Test Setup](https://raw.githubusercontent.com/CMPUT301W24T29/QuickScanQuestPro/main/Tests_README.txt)
 * Part 4:
+  * [Updated UI Mockups](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-4:-Updated-UI-Mockups)
+  * [Updated Storyboard Sequences](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-4:-Updated-Storyboard-Sequences)
+  * [Updated UML Diagrams](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Part-4:-UML-Diagrams)
+  * [Test Setup](https://raw.githubusercontent.com/CMPUT301W24T29/QuickScanQuestPro/main/Tests_README.txt)
