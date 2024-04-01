@@ -11,3 +11,7 @@
 ### Enlarged Photo Fragment
 #### When an image is clicked from the list of event or user photo it shows an enlarged version and gives the option to delete
 <img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/OpenedUpImage.png">
+
+### Reuse Checkin/Promo Buttons
+#### Clicking these buttons during event creation allows the organizer to use a different, existing qr code that is not already in use by the app. This shows one succesfully set custom QR and one error message that is displayed when attempting to use a code thats already in use by an event.
+<img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/ReuseQRButtons.png">
