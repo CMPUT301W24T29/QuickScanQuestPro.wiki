@@ -10,7 +10,7 @@ Welcome to the QuickScanQuestPro wiki!
 | Alastair Macdonald | alastai1 |
 | Eric Mah | emah2 |
 | Shawn Belhumeur | sdbelhum |
-| Pooja | pprasad1 |
+| Pooja Prasad | pprasad1 |
 
 # Meeting Minutes
 * [11-Feb-2024](https://github.com/CMPUT301W24T29/QuickScanQuestPro/wiki/Meeting-2024-02-11)
