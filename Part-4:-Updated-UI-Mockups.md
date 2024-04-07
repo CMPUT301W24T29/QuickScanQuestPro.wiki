@@ -15,3 +15,7 @@
 ### Reuse Checkin/Promo Buttons
 #### Clicking these buttons during event creation allows the organizer to use a different, existing qr code that is not already in use by the app. This shows one succesfully set custom QR and one error message that is displayed when attempting to use a code thats already in use by an event.
 <img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/ReuseQRButtons.png">
+
+### Admin Event List Fragment
+#### The admin is able to view the list of all events and delete them if needed. 
+<img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/AdminEvent.png">
