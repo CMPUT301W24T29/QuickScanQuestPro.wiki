@@ -117,3 +117,15 @@
 * Notification message
 <img width="143" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/assets/93353004/0073ece6-7133-4a94-8b62-f677c8a67915">
 
+## Geo Location
+#### The user can enable either coarse or fine geolocation for event verification
+<img width="146" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/enablingGeoLoc.png">
+
+<img width="146" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/geolocpermissions.png">
+
+#### The organizer is able to see a heatmap of where the attendees are checking in from
+<img width="146" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/heatmap.png">
+
+
+
+
