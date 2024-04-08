@@ -19,3 +19,10 @@
 ### Admin Event List Fragment
 #### The admin is able to view the list of all events and delete them if needed. 
 <img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/AdminEvent.png">
+
+### Event Creation Fragment
+#### The fragment allows the user to create an event by filling up the required information. The user can also optionally put a cap on the maximum number of signups for the event.
+<img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/eventCreation.png">
+
+#### While creating an event the organizer can also upload event banner for the event being created
+<img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/eventCreationPictureUpload.png">
