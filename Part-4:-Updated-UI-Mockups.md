@@ -26,3 +26,15 @@
 
 #### While creating an event the organizer can also upload event banner for the event being created
 <img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/eventCreationPictureUpload.png">
+
+### Event Dashboard Fragment
+#### This event dashboard shows the event the user has checked into, the list of events the user has organized, the list of events the user has chosen to sign up for. All of these personalized events relating to the user are accessible with a drop down menu. The user can also browse all other events if they click on browse events.
+<img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/eventDashboardFragment1.jpg">
+
+### Browse Events Fragment
+#### The user can browse all events being organized and click on an event if they are interested to know more. 
+<img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/browseEvents.jpg">
+
+### Event Details Fragment
+#### If the user clicks on an event they are able to see the details of the event. If interested they can seamlessly signup by clicking the right button
+<img width="162" alt="image" src="https://github.com/CMPUT301W24T29/QuickScanQuestPro/blob/main/MockupUIpictures/MockupUI/eventDetails.png">
